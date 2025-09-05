@@ -1,0 +1,151 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #2e2d2d;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+header{
+    background: #333;
+    color: #fff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: 3px solid #e8491d;
+}
+header .logo{
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+}
+ header nav{
+    float: right;
+    margin-top: 10px;
+ }
+ header li{
+    float: left;
+    display: inline;
+    padding: 0 20px 0 20px;
+ }
+ header a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+ }
+ header a:hover{
+    color: #e8491d;
+    font-weight: bold;
+ }
+ .hero{
+    background-image: url('images/cozycoffeeshop.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+ }
+ .hero h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+ } 
+ .hero p{
+    font-size: 20px;
+    margin-bottom: 30px;
+ }
+ .cta-button{
+    background-color: #e8491d;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+ }
+ .cta-button:hover{
+    background-color: #572818;
+ }
+ .About-us{
+    padding: 50px 0;
+    background-color: #fff;
+ }
+ .Menu{
+    padding: 50px 0;
+    background-color: #fff;
+ }
+ .Menu h2{
+    text-align: center;
+    margin-bottom: 30px;
+ }
+ .menu-item{
+    display: inline-block;
+    margin: 20px;
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 5px;
+    transition: all 0.5s ease;
+ }
+ .menu-item:hover{
+    box-shadow: #333;
+    background-color: aqua;
+ }
+
+.menu-item img{
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+ }
+.Contact-info{
+    padding: 50px 0;
+    text-align: center;
+    background-color: #f4f4f4;
+ }
+footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+ }
+footer a{
+    color: #e8491d;
+    text-decoration: none;
+    flex-direction: column;
+ }
+ footer a:hover{
+    text-decoration: underline;
+ }
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+input, textarea{
+    padding: 8px;
+    width: 100%;
+}
+@media (max-width: 768px){
+    .container{
+        width: 90%;
+    }
+    header .logo, header nav, header li{
+        float: none;
+        text-align: center;
+    }
+    .menu-item{
+        flex-direction: column;
+        width: 80%;
+        margin: 10px 0;
+    }
+}
